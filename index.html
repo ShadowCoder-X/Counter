@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart</title>
+
+    <style>
+      h1 {
+        font-family: sans-serif;
+        font-size: 50px;
+        line-height: 1.3;
+        width: 100vw;
+        padding: 30px;
+        text-align: center;
+        /*color: white;*/
+      }
+
+      .color-box {
+        justify-content: center;
+        margin: 0 auto;
+        margin-bottom: 15px;
+        width: 300px;
+        height: 300px;
+        border: 2px solid;
+      }
+
+      .btn-group {
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+      }
+
+      .priceTotal {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="main-heading">Shopping Cart</h1>
+
+    <div class="btn-group">
+      <button id="decrease-btn">-</button>
+      <p id="quantity">1</p>
+      <button id="increase-btn">+</button>
+    </div>
+    <p class="priceTotal">19.99</p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
